@@ -2,47 +2,99 @@ export function ProjectsSection() {
   const projects = [
     {
       id: 1,
-      name: "E-Commerce Platform",
-      type: "MAIN QUEST",
+      name: "Maintenance Check & Safety (MCKY)",
+      type: "SPECIAL QUEST",
       difficulty: "LEGENDARY",
-      tech: ["React", "Node.js", "MongoDB"],
+      tech: ["Vue", "FlaskAPI", "Python", "Firebase", "TensorFlow"],
       status: "COMPLETED",
       reward: "1000 EXP",
-      description: "Built a full-stack e-commerce platform with payment integration and admin dashboard.",
-      image: "/8-bit-pixel-art-e-commerce-website-interface-retro.jpg",
+      description: "Build an website & analysis the data for maintenance check & safety fleet for logistics base on Machine Learning.",
+      image: "/project/mcky-dashboard.png",
+      link: "https://mcky.vercel.app/#/maintenance-distribution",
     },
     {
       id: 2,
-      name: "Task Management App",
-      type: "SIDE QUEST",
+      name: "Chat Sentiment Analysis (NLP)",
+      type: "WEEKLY QUEST",
       difficulty: "EPIC",
-      tech: ["Vue.js", "Firebase"],
+      tech: ["TensorFlow", "Streamlit", "Python", "NLTK", "huggingface"],
       status: "COMPLETED",
       reward: "750 EXP",
-      description: "Created a collaborative task management application with real-time updates.",
-      image: "/8-bit-pixel-art-task-management-app-interface-retr.jpg",
+      description: "Developed an NLP chat application with sentiment analysis using TensorFlow and Streamlit.",
+      image: "/project/chat-sentiment.png",
+      link: "https://huggingface.co/spaces/HelasOn7/NLP-Chat-Sentiment",
     },
     {
       id: 3,
-      name: "Weather Dashboard",
-      type: "DAILY QUEST",
+      name: "Baseketball Player Injury Prediction",
+      type: "MONTHLY QUEST",
       difficulty: "RARE",
-      tech: ["JavaScript", "API"],
+      tech: ["Decision Tree", "AdaBoost", "Random Forest", "Python", "Streamlit", "KNN", "kaggle"],
       status: "COMPLETED",
       reward: "500 EXP",
-      description: "Developed a responsive weather dashboard with location-based forecasts.",
+      description: "Developed an injury prediction model for basketball players using ensemble learning techniques.",
       image: "/8-bit-pixel-art-weather-app-interface-retro-gaming.jpg",
+      link: "https://huggingface.co/spaces/HelasOn7/Basketball_Player_Injury",
     },
     {
       id: 4,
       name: "Portfolio Website",
-      type: "SPECIAL QUEST",
+      type: "SIDE QUEST",
       difficulty: "MYTHIC",
       tech: ["Next.js", "Tailwind"],
       status: "IN PROGRESS",
       reward: "??? EXP",
       description: "Crafting an epic RPG-themed portfolio to showcase my adventures.",
       image: "/8-bit-pixel-art-portfolio-website-interface-retro-.jpg",
+      link: "https://github.com/helason7/rpg-portfolio",
+    },
+    {
+      id: 5,
+      name: "ETL Process Automation",
+      type: "MONTHLY QUEST",
+      difficulty: "NORMAL",
+      tech: ["AirFlow", "ElasticSearch", "Kibana", "Python", "GreatExpectations", "Postgres", "Docker"],
+      status: "COMPLETED",
+      reward: "500 EXP",
+      description: "Performing ETL processes. From raw data, creating scheduling processes for data processing, to creating dashboards that will be used for analysis and also provide business insights and recommendations.",
+      image: "/project/etl.jpg",
+      link: "https://github.com/helason7/ETL-processing",
+    },
+    {
+      id: 6,
+      name: "Portaverse",
+      type: "DAILY QUEST",
+      difficulty: "EPIC",
+      tech: ["Node.js", "Nest.js", "Express", "AWS S3", "Huawei OBS", "Postgres", "Docker", "jenkins", "argoCD"],
+      status: "COMPLETED",
+      reward: "1000 EXP",
+      description: "Create a REST API (Back-End) with the Node.js Framework (Nest.js and Express.js) based on the assigned task, as well as migrate the code from AWS S3 to Huawei OBS, and deploy it to a production environment with Jenkins and ArgoCD.",
+      image: "/project/portaverse.png",
+      link: "https://portaverse.pelindo.co.id/",
+    },
+    {
+      id: 7,
+      name: "E-Service Pelindo",
+      type: "DAILY QUEST",
+      difficulty: "MYTHIC",
+      tech: ["PHP", "CI", "Oracle", "HTML", "Javascript", "CSS"],
+      status: "COMPLETED",
+      reward: "1000 EXP",
+      description: "Create Rest API with PHP using CURL to Integrated to billing system and also make sure that existing system is keep running well, ensure the data flow is running well for billing system, and also make sure that the customers can make booking orders & payment.",
+      image: "/project/eservice.png",
+      link: "https://eservice.pelindo.co.id/",
+    },
+    {
+      id: 8,
+      name: "Autogate, Customs Modul, & Post-Gate system",
+      type: "DAILY QUEST",
+      difficulty: "LEGENDARY",
+      tech: ["Laravel", "Vue", "Oracle", "lumen", "Javascript", "CSS"],
+      status: "COMPLETED",
+      reward: "1000 EXP",
+      description: "Created Rest API (Back-end) for integrated to gate surrounding system with laravel lumen. Created Customs Modul Apps for the Customs (Front-End) to monitoring, hold and release container. Created Post-Gate Apps for Buffering Area after Tapping Card to handling the recjected Truck / Container, Create an PL for ordering association Truck – Container on Yard.",
+      image: "/8-bit-pixel-art-e-commerce-website-interface-retro.jpg",
+      link: "",
     },
   ]
 
@@ -127,7 +179,18 @@ export function ProjectsSection() {
                 </div>
 
                 <div className="mt-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="text-xs text-primary">{"> Click to view quest details..."}</div>
+                  {project.link ? (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs text-primary underline hover:text-accent transition-colors duration-200"
+                    >
+                      {"> Click to view quest details..."}
+                    </a>
+                  ) : (
+                    <span className="text-xs text-muted-foreground">No link available</span>
+                  )}
                 </div>
               </div>
             ))}

@@ -42,7 +42,7 @@ export function ContactSection() {
         <div className="bg-card border-4 border-primary p-8 relative">
           <div className="flex items-start gap-4 mb-6">
             <div className="flex-shrink-0">
-              <img src="/8-bit-pixel-art-npc-character-messenger-retro-gami.jpg" alt="NPC Messenger" className="w-16 h-16 border-2 border-primary" />
+              <img src="/36.png" alt="NPC Messenger" className="w-16 h-16 border-2 border-primary" />
             </div>
             <div className="flex-1">
               <h3 className="text-sm text-primary mb-2">CONTACT_NPC</h3>
@@ -156,9 +156,9 @@ export function ContactSection() {
           <p className="text-xs text-muted-foreground mb-4">{"> Alternative communication channels:"}</p>
           <div className="flex justify-center gap-4">
             {[
-              { name: "EMAIL", value: "alex@developer.quest" },
-              { name: "LINKEDIN", value: "/in/alexdeveloper" },
-              { name: "GITHUB", value: "/alexdeveloper" },
+              { name: "EMAIL", value: "heilhelas@gmail.com" },
+              { name: "LINKEDIN", value: "/in/fhad-saleh-5b4761168" },
+              { name: "GITHUB", value: "/helason7" },
             ].map((contact) => (
               <div key={contact.name} className="text-center">
                 <p className="text-xs text-muted-foreground">{contact.name}</p>
